@@ -188,7 +188,7 @@ def predict_distilbert(model, tokenizer, text):
 st.title("🛍️ Customer Reviews Analyzer")
 
 st.write(
-    "Analyze customer reviews using "
+    "Analyze customer reviews"
 )
 
 st.divider()
